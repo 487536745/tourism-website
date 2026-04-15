@@ -1,0 +1,24 @@
+{
+  "name": "tourism-website",
+  "version": "1.0.0",
+  "description": "Local Tourism Promotion Website - Collaborative project for showcasing tourist attractions and travel information",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html",
+    "serve": "parcel serve src/index.html",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "tourism",
+    "website",
+    "static",
+    "collaborative",
+    "docker"
+  ],
+  "author": "Team Lead",
+  "license": "MIT",
+  "devDependencies": {
+    "parcel": "^2.12.0"
+  }
+}
